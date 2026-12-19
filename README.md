@@ -37,5 +37,4 @@ Sample Superstore Dataset containing information about orders, customers, produc
 ## Outcome
 Successfully developed an interactive sales performance dashboard to support business analysis and data-driven decision-making.
 
-**Project Type:** Business Intelligence & Data Analytics  
-**Week:** 4 – Internship Project
+
